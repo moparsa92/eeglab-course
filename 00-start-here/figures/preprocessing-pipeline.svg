@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1330" viewBox="0 0 1600 1330" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1330" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="60" y="72" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="800" fill="#0f172a" text-anchor="start">Course 2 · The preprocessing pipeline</text>
+<text x="60" y="108" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="400" fill="#475569" text-anchor="start">Do the steps in this order. Each number is one section of the course, with screenshots and code.</text>
+<rect x="40" y="150" width="1520" height="186" rx="16" fill="#eff6ff" stroke="none" stroke-width="0"/>
+<rect x="40" y="150" width="8" height="186" rx="4" fill="#2563eb"/>
+<text x="70" y="186" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#2563eb" text-anchor="start">A  ·  Check the raw data</text>
+<rect x="70" y="206" width="264" height="112" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="96" cy="234" r="16" fill="#2563eb"/>
+<text x="96" y="240" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="120" y="240" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Inspect the raw data</text>
+<text x="86" y="272" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">scroll, spectrum, note problems</text>
+<text x="86" y="298" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Plot &gt; Channel data (scroll)</text>
+<path d="M338 262.0 H364" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="369" y="206" width="264" height="112" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="395" cy="234" r="16" fill="#2563eb"/>
+<text x="395" y="240" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="419" y="240" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Check events and channels</text>
+<text x="385" y="272" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">event codes, locations, EOG types</text>
+<text x="385" y="298" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Edit &gt; Event values / Channel locations</text>
+<path d="M637 262.0 H663" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="668" y="206" width="264" height="112" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="694" cy="234" r="16" fill="#2563eb"/>
+<text x="694" y="240" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="718" y="240" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Resample if needed</text>
+<text x="684" y="272" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">e.g. to 250 Hz, saves time</text>
+<text x="684" y="298" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Change sampling rate</text>
+<path d="M800.0 340 V372" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="376" width="1520" height="186" rx="16" fill="#f0fdfa" stroke="none" stroke-width="0"/>
+<rect x="40" y="376" width="8" height="186" rx="4" fill="#0d9488"/>
+<text x="70" y="412" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0d9488" text-anchor="start">B  ·  Clean the continuous signal</text>
+<rect x="70" y="432" width="264" height="112" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+<circle cx="96" cy="460" r="16" fill="#0d9488"/>
+<text x="96" y="466" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="120" y="466" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">High-pass: two copies</text>
+<text x="86" y="498" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">0.1 Hz to analyse, 1 Hz for ICA</text>
+<text x="86" y="524" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Filter the data</text>
+<path d="M338 488.0 H364" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="369" y="432" width="264" height="112" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+<circle cx="395" cy="460" r="16" fill="#0d9488"/>
+<text x="395" y="466" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="419" y="466" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Remove line noise</text>
+<text x="385" y="498" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">50/60 Hz from the mains</text>
+<text x="385" y="524" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Zapline-plus</text>
+<path d="M637 488.0 H663" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="668" y="432" width="264" height="112" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+<circle cx="694" cy="460" r="16" fill="#0d9488"/>
+<text x="694" y="466" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="718" y="466" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Remove bad channels</text>
+<text x="684" y="498" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">flat, noisy or uncorrelated</text>
+<text x="684" y="524" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Clean Rawdata</text>
+<path d="M936 488.0 H962" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="967" y="432" width="264" height="112" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+<circle cx="993" cy="460" r="16" fill="#0d9488"/>
+<text x="993" y="466" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="1017" y="466" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Average reference</text>
+<text x="983" y="498" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">and note the new data rank</text>
+<text x="983" y="524" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Re-reference the data</text>
+<path d="M800.0 566 V598" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="602" width="1520" height="186" rx="16" fill="#f5f3ff" stroke="none" stroke-width="0"/>
+<rect x="40" y="602" width="8" height="186" rx="4" fill="#7c3aed"/>
+<text x="70" y="638" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#7c3aed" text-anchor="start">C  ·  Remove artifacts with ICA</text>
+<rect x="70" y="658" width="264" height="112" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="96" cy="686" r="16" fill="#7c3aed"/>
+<text x="96" y="692" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<text x="120" y="692" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Run ICA on the 1 Hz copy</text>
+<text x="86" y="724" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">Extended Infomax, rank-corrected</text>
+<text x="86" y="750" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Decompose data by ICA</text>
+<path d="M338 714.0 H364" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="369" y="658" width="264" height="112" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="395" cy="686" r="16" fill="#7c3aed"/>
+<text x="395" y="692" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<text x="419" y="692" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Label components</text>
+<text x="385" y="724" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">ICLabel, then check by eye</text>
+<text x="385" y="750" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; ICLabel</text>
+<path d="M637 714.0 H663" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="668" y="658" width="264" height="112" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="694" cy="686" r="16" fill="#7c3aed"/>
+<text x="694" y="692" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<text x="718" y="692" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Copy ICA to the 0.1 Hz data</text>
+<text x="684" y="724" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">same channels, same reference</text>
+<text x="684" y="750" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">one line of script</text>
+<path d="M936 714.0 H962" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="967" y="658" width="264" height="112" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="993" cy="686" r="16" fill="#7c3aed"/>
+<text x="993" y="692" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">11</text>
+<text x="1017" y="692" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Remove artifact ICs</text>
+<text x="983" y="724" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">eye, muscle, heart, line noise</text>
+<text x="983" y="750" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Remove components</text>
+<path d="M800.0 792 V824" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="828" width="1520" height="186" rx="16" fill="#fffbeb" stroke="none" stroke-width="0"/>
+<rect x="40" y="828" width="8" height="186" rx="4" fill="#d97706"/>
+<text x="70" y="864" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#d97706" text-anchor="start">D  ·  Rebuild and cut into trials</text>
+<rect x="70" y="884" width="264" height="112" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<circle cx="96" cy="912" r="16" fill="#d97706"/>
+<text x="96" y="918" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<text x="120" y="918" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Interpolate bad channels</text>
+<text x="86" y="950" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">back to the full montage</text>
+<text x="86" y="976" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Interpolate electrodes</text>
+<path d="M338 940.0 H364" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="369" y="884" width="264" height="112" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<circle cx="395" cy="912" r="16" fill="#d97706"/>
+<text x="395" y="918" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<text x="419" y="918" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Average reference again</text>
+<text x="385" y="950" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">interpolated channels included</text>
+<text x="385" y="976" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Re-reference the data</text>
+<path d="M637 940.0 H663" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="668" y="884" width="264" height="112" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<circle cx="694" cy="912" r="16" fill="#d97706"/>
+<text x="694" y="918" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">14</text>
+<text x="718" y="918" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Extract epochs</text>
+<text x="684" y="950" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">time-lock to the stimulus</text>
+<text x="684" y="976" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Extract epochs</text>
+<path d="M936 940.0 H962" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="967" y="884" width="264" height="112" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<circle cx="993" cy="912" r="16" fill="#d97706"/>
+<text x="993" y="918" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">15</text>
+<text x="1017" y="918" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Baseline correction</text>
+<text x="983" y="950" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">e.g. -200 to 0 ms</text>
+<text x="983" y="976" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Remove epoch baseline</text>
+<path d="M1235 940.0 H1261" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1266" y="884" width="264" height="112" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<circle cx="1292" cy="912" r="16" fill="#d97706"/>
+<text x="1292" y="918" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">16</text>
+<text x="1316" y="918" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Reject bad epochs</text>
+<text x="1282" y="950" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">e.g. beyond ±100 µV</text>
+<text x="1282" y="976" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">Tools &gt; Reject data epochs</text>
+<path d="M800.0 1018 V1050" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="1054" width="1520" height="186" rx="16" fill="#f1f5f9" stroke="none" stroke-width="0"/>
+<rect x="40" y="1054" width="8" height="186" rx="4" fill="#475569"/>
+<text x="70" y="1090" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#475569" text-anchor="start">E  ·  Save and report</text>
+<rect x="70" y="1110" width="264" height="112" rx="12" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+<circle cx="96" cy="1138" r="16" fill="#475569"/>
+<text x="96" y="1144" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">17</text>
+<text x="120" y="1144" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Save + processing report</text>
+<text x="86" y="1176" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">channels, ICs and trials removed</text>
+<text x="86" y="1202" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start">File &gt; Save current dataset</text>
+<text x="60" y="1300" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#475569" text-anchor="start">Steps 3 and 5 depend on your recording. Step 4 keeps two copies of the data: ICA learns from the 1 Hz copy, and you analyse the 0.1 Hz copy.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2ZTZhMDc1OC1kNjRkLTQzZGYtYTQyZC1mOGNhNmJjNmZiOTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaClm63snZYNO4rWvHPh4l5cAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5Y2U1NzIxZC0zYjc3LTQ0Y2UtODIzMS1mNzM3NzhkZDljZTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoqJJMjtwdBoF1dAqR6njQggAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggCf9npw4mWVIJ+Mp5Bj9kHKHiow2hHFMgFd9BxpZDSKikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNOXeWdJ33kXgPa56TDatVwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHFYHr0gXC9SxR31wxY0YGS293YHEDdgGZynTCLaWfWbZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUUqZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZlNmEwNzU4LWQ2NGQtNDNkZi1hNDJkLWY4Y2E2YmM2ZmI5OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjEzZWRmODAzLTI4ZjItNDA4Ni1hZTE4LWQ2MjU3MDM2NGI2NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAJ/2enDiZZUgn4ynkGP2QcoeKjDaEcUyAV30HGlkNIqKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg9LSrN2DKY5GmSr/cf3k5i5aykcpK3n1/IhuQblLP+hSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggiwxolXKsTzigUlg9fZwLER2Lh+ywgTkZ41uTzDCR4VF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGtG7iDMBVzgjot0GZh5qAKLIEsuR6layocuu1qKhoziqQerSRdLKUiELPE60q24A5e9yfDAr4VoIyXfk5va3JU=</c2pa:manifest></metadata></svg>
