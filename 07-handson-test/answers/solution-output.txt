@@ -1,0 +1,69 @@
+[raw] 79 channels (EEG 64, GSR 2, MISC 11, RESP 1, TEMP 1), 256 Hz, 758.0 s, 863 events
+[raw] events: ignore 3, noise 111, noise_with_reponse 1, oddball 1, oddball_with_reponse 112, response 113, standard 522
+[raw] mean of Fp1 -259360 uV, of Oz 11444 uV; EEG.ref = common
+[raw] stimulus onset asynchrony: median 1.008 s, 5th-95th percentile 0.938-1.074 s
+[prep] sub-001  758 s, AC on  line   2.9 dB; bad Fp1 FT7 C5 T7 TP7 P9 T8 rank 56; ICs removed 2 (eye 2, muscle 0); brain ICs 13; max eye p 0.95
+[prep] sub-002  753 s, AC on  line  10.6 dB; bad Fp1 FC5 C5 T7 TP7 CP5 P3 P5 P7 P9 PO7 Iz Fz F2 F4 F6 F8 FT8 FC6 FC4 FC2 C2 TP8 CP6 P8 rank 38; ICs removed 1 (eye 1, muscle 0); brain ICs 8; max eye p 0.97
+[prep] sub-003  753 s, AC off line   7.1 dB; bad Fp1 FC5 TP7 P9 FC2 P6 rank 57; ICs removed 2 (eye 2, muscle 0); brain ICs 10; max eye p 0.98
+[prep] sub-004  753 s, AC off line   8.2 dB; bad Fp1 T7 TP7 CP5 FT8 C4 T8 TP8 rank 55; ICs removed 0 (eye 0, muscle 0); brain ICs 5; max eye p 0.42
+[prep] sub-005  753 s, AC off line   9.0 dB; bad Fp1 F5 T7 CP1 PO7 FC6 C2 C4 C6 CP4 P6 P8 rank 51; ICs removed 2 (eye 2, muscle 0); brain ICs 3; max eye p 0.98
+[prep] sub-006  816 s, AC off line   6.4 dB; bad Fp1 F5 TP7 FT8 FC6 C2 C4 C6 CP6 P8 rank 53; ICs removed 1 (eye 1, muscle 0); brain ICs 12; max eye p 0.80
+[prep] sub-007  761 s, AC on  line   5.0 dB; bad Fp1 CP5 P1 O1 Fpz AFz FC6 O2 rank 55; ICs removed 2 (eye 2, muscle 0); brain ICs 9; max eye p 0.82
+[prep] sub-008  758 s, AC off line  11.7 dB; bad Fp1 FT7 C5 T7 FT8 T8 rank 57; ICs removed 2 (eye 2, muscle 0); brain ICs 12; max eye p 0.87
+[prep] sub-009  762 s, AC on  line   7.1 dB; bad Fp1 FC5 C5 PO3 FC6 FC4 P6 PO8 rank 55; ICs removed 1 (eye 1, muscle 0); brain ICs 11; max eye p 0.88
+[prep] sub-010  758 s, AC on  line   2.1 dB; bad Fp1 P9 F8 FT8 C2 CP2 rank 57; ICs removed 1 (eye 1, muscle 0); brain ICs 14; max eye p 0.71
+[prep] sub-011  758 s, AC on  line  14.2 dB; bad Fp1 AF3 F1 F5 F7 FC3 C1 T7 TP7 CP1 P3 PO7 CPz F8 FT8 FC6 FC4 C2 C6 T8 TP8 CP6 CP2 P2 P4 P6 P8 PO8 O2 rank 34; ICs removed 3 (eye 3, muscle 0); brain ICs 4; max eye p 0.97
+[prep] sub-012   95 s, AC on  line   2.1 dB; bad Fp1 T7 P9 Iz T8 P10 rank 57; ICs removed 1 (eye 1, muscle 0); brain ICs 13; max eye p 0.89
+[prep] sub-013  757 s, AC on  line   4.6 dB; bad Fp1 CP5 Iz FC4 Cz CP4 rank 57; ICs removed 2 (eye 2, muscle 0); brain ICs 10; max eye p 0.93
+[excl] excluded: sub-002, sub-011, sub-012; analysed: n = 10
+[ac] 50 Hz line noise, AC on (n = 8) 6.1 dB vs off (n = 5) 8.5 dB; Welch t(10.6) = -1.36, p = 0.203
+[beh] sub-001 hits 112, misses 1, false alarms noise 1 standard 0, median RT 461 ms; epochs 518/111/110
+[beh] sub-003 hits 109, misses 3, false alarms noise 0 standard 2, median RT 480 ms; epochs 502/104/101
+[beh] sub-004 hits 110, misses 1, false alarms noise 0 standard 0, median RT 600 ms; epochs 325/70/71
+[beh] sub-005 hits 108, misses 4, false alarms noise 1 standard 1, median RT 590 ms; epochs 513/108/107
+[beh] sub-006 hits  88, misses 26, false alarms noise 0 standard 0, median RT 459 ms; epochs 476/78/98
+[beh] sub-007 hits 100, misses 13, false alarms noise 1 standard 11, median RT 473 ms; epochs 155/22/32
+[beh] sub-008 hits  65, misses 47, false alarms noise 0 standard 6, median RT 594 ms; epochs 482/60/104
+[beh] sub-009 hits 111, misses 1, false alarms noise 1 standard 0, median RT 348 ms; epochs 248/58/59
+[beh] sub-010 hits 111, misses 2, false alarms noise 5 standard 1, median RT 379 ms; epochs 491/105/97
+[beh] sub-013 hits 103, misses 8, false alarms noise 0 standard 0, median RT 457 ms; epochs 429/87/93
+[beh] hit rate mean 0.906 (min 0.580); false alarms in total: noise 9, standard 21; RT mean of medians 484 ms (sd 87, range 348-600)
+[beh] epochs kept, mean: standard 414, oddball 80, noise 87
+[erp] N1 standard FCz 80-130 ms: -1.19 uV (sd 1.66)
+[erp] P3b oddball     Pz 300-500 ms: 3.24 vs standard -2.71 uV; paired t(9) = 6.17, p = 0.00017, dz = 1.95, CI [3.76 8.12]
+[erp] P3a noise       FCz 250-350 ms: 2.49 vs standard 0.55 uV; paired t(9) = 2.21, p = 0.054, dz = 0.70, CI [-0.05 3.93]
+[erp] oddball at FCz  FCz 250-350 ms: -1.31 vs standard 0.55 uV; paired t(9) = -1.75, p = 0.11, dz = -0.55, CI [-4.27 0.55]
+[erp] noise at Pz     Pz 300-500 ms: -1.09 vs standard -2.71 uV; paired t(9) = 2.84, p = 0.019, dz = 0.90, CI [0.33 2.90]
+[topo] oddball_with_reponse minus standard, 301-500 ms: largest at Pz (5.94 uV); Fz -1.94, Cz 0.36, Pz 5.94
+[topo] noise minus standard, 250-348 ms: largest at C1 (2.24 uV); Fz 1.04, Cz 1.66, Pz 1.48
+[topo] FCz-minus-Pz of the difference: noise 0.46 uV, oddball -7.62 uV; paired t(9) = 5.21, p = 0.00056
+[lat] oddball_with_reponse minus standard at Pz, 50% area 250-700 ms: 476 ms (sd 44, n = 10)
+[lat] noise minus standard at FCz, 50% area 250-700 ms: 357 ms (sd 47, n = 10)
+[lat] noise (FCz) vs oddball (Pz): paired t(9) = -5.69, p = 0.0003
+[study] 10 datasets; variable type = standard/oddball_with_reponse/noise, pairing on
+[clust] oddball_with_reponse vs standard: larger, p = 0.0030, 2856 points, 74 to 797 ms, 30 channels, mean diff +3.13 uV
+[clust] oddball_with_reponse vs standard: smaller, p = 0.0090, 1827 points, 316 to 797 ms, 27 channels, mean diff -3.62 uV
+[clust] noise vs standard: larger, p = 0.0010, 1064 points, 109 to 785 ms, 28 channels, mean diff +1.71 uV
+[clust] noise vs standard: smaller, p = 0.0080, 739 points, 195 to 496 ms, 20 channels, mean diff -2.28 uV
+[iaf] Oz, whole recording: centre of gravity 9.86 Hz (sd 0.30, range 9.42-10.32); peak 9.80 Hz; alpha / neighbours 8.1 dB (range -0.6-13.9)
+[tf] output times -441 to 941 ms
+[tf] Fz theta ERSP oddball +2.57, standard +0.24; paired t(9) = 5.71, p = 0.00029
+[tf] Fz alpha ERSP oddball -2.35, standard -0.00; paired t(9) = -3.43, p = 0.0075
+[tf] Fz theta ITC  oddball +0.30, standard +0.18; paired t(9) = 4.36, p = 0.0018
+[tf] Cz theta ERSP oddball +2.91, standard +0.79; paired t(9) = 5.51, p = 0.00037
+[tf] Cz alpha ERSP oddball -2.15, standard -0.09; paired t(9) = -3.70, p = 0.0049
+[tf] Cz theta ITC  oddball +0.26, standard +0.21; paired t(9) = 1.17, p = 0.27
+[tf] Pz theta ERSP oddball +0.60, standard +0.22; paired t(9) = 0.78, p = 0.46
+[tf] Pz alpha ERSP oddball -2.70, standard +0.07; paired t(9) = -3.57, p = 0.0061
+[tf] Pz theta ITC  oddball +0.25, standard +0.10; paired t(9) = 6.06, p = 0.00019
+[dip] sub-001: 57 channels, 56 components, 2 removed in cleaning ([2 5])
+[dip] kept components with RV < 15%: 15; of these brain >= 0.5: 7
+[dip] IC3  brain 0.99, alpha +10.4 dB, RV 9.9%, [-25 -31 22] no area
+[dip] IC6  brain 0.60, alpha +10.0 dB, RV 8.2%, [8 -103 -12] lateraloccipital R
+[dip] IC1  brain 1.00, alpha +8.4 dB, RV 2.1%, [9 -51 7] lingual R
+[dip] IC4  brain 0.99, alpha +8.1 dB, RV 2.2%, [26 -54 32] precuneus R
+[pvaf] IC3  pvaf 52.8%, brain 0.99, RV 9.9%, [-25 -31 22] no area
+[pvaf] IC7  pvaf 29.1%, brain 0.94, RV 5.6%, [11 -47 49] precuneus R
+[pvaf] IC4  pvaf 14.9%, brain 0.99, RV 2.2%, [26 -54 32] precuneus R
+[pvaf] IC8  pvaf 7.4%, brain 0.22, RV 12.3%, [28 27 26] parsopercularis R
+VERIFY OK
